@@ -235,4 +235,13 @@ warm-up line (`"warmup": true`), which is excluded from the results.
 
 ## Results
 
-To be added.
+| File | Contents |
+|---|---|
+| `results/time_ants_cpu.json` | ANTs, CPU (32 threads) |
+| `results/time_fireants_greedy_cpu.json`, `results/time_fireants_syn_cpu.json` | FireANTs greedy / SyN, CPU (32 threads) |
+| `results/time_fireants_greedy_gpu.json`, `results/time_fireants_syn_gpu.json` | FireANTs greedy / SyN, GPU |
+| `results/dice_fireants_greedy_gpu.json` | FireANTs greedy Dice, GPU (same settings and pairs as the GPU timing) |
+
+Each file holds, per dataset: the settings and initialisation, summary statistics (mean, SD, median, quartiles,
+range) and every pair's value, plus the package versions and hardware. A dataset is included only when every ordered
+pair is done; `datasets_pending` lists the rest (CPU LPBA40 is still running).

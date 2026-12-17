@@ -1,0 +1,3830 @@
+{
+ "method": "fireants_syn",
+ "device": "cpu",
+ "measure": "wall-clock seconds of the deformable registration call only",
+ "environment": {
+  "python": "3.11.15",
+  "torch": "2.8.0+cu128",
+  "ants": "0.6.1",
+  "fireants": "unknown",
+  "SimpleITK": "2.2.1",
+  "fireants_commit": "3a0a6a9",
+  "fused_ops": "not used (CPU)"
+ },
+ "hardware": {
+  "cpu": "Intel Xeon Processor (Icelake)",
+  "cpu_count": 124,
+  "threads": 32,
+  "gpu": null
+ },
+ "harness_note": "Produced with the code in this repository. Some records were written by an earlier version of the same harness (one bench.py file; utils.py was named fig4a_common.py); the registration, timing and Dice code is identical.",
+ "datasets_pending": {
+  "lpba40": "1163/1560 pairs (not complete yet)"
+ },
+ "datasets": {
+  "mgh10": {
+   "n_pairs": 90,
+   "init": "com",
+   "config": {
+    "settings_from": "test_mgh10.py",
+    "affine_iters": [
+     100,
+     50,
+     25,
+     20
+    ],
+    "loss": "cc",
+    "iterations": [
+     200,
+     100,
+     25
+    ],
+    "cc_kernel_size": 7,
+    "optimizer_lr": 0.25,
+    "smooth_grad_sigma": 0.25,
+    "smooth_warp_sigma": 0.5
+   },
+   "seconds": {
+    "n": 90,
+    "mean": 108.88843537875995,
+    "sd": 9.150336450234077,
+    "median": 104.75189874554053,
+    "q1": 102.54664348921506,
+    "q3": 115.82070510499761,
+    "min": 97.21147785196081,
+    "max": 129.33968284504954
+   },
+   "pairs": [
+    {
+     "fixed_idx": 0,
+     "moving_idx": 1,
+     "fixed": "g1.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 97.21147785196081
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 2,
+     "fixed": "g1.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 103.1283545269398
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 3,
+     "fixed": "g1.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 101.96954007598106
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 4,
+     "fixed": "g1.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 102.84536505199503
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 5,
+     "fixed": "g1.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 103.20505810994655
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 6,
+     "fixed": "g1.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 102.35978011693805
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 7,
+     "fixed": "g1.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 102.49129031901248
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 8,
+     "fixed": "g1.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 100.9133361649001
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 9,
+     "fixed": "g1.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 101.84563105809502
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 0,
+     "fixed": "g2.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 100.16027023002971
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 2,
+     "fixed": "g2.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 100.96490374999121
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 3,
+     "fixed": "g2.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 100.90030087903142
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 4,
+     "fixed": "g2.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 103.03847301390488
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 5,
+     "fixed": "g2.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 111.75188762694597
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 6,
+     "fixed": "g2.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 102.04247428197414
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 7,
+     "fixed": "g2.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 106.87987542094197
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 8,
+     "fixed": "g2.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 105.58487421704922
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 9,
+     "fixed": "g2.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 104.21752919990104
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 0,
+     "fixed": "g3.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 105.37738048296887
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 1,
+     "fixed": "g3.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 103.87378235801589
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 3,
+     "fixed": "g3.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 103.58491733798292
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 4,
+     "fixed": "g3.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 104.01063683500979
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 5,
+     "fixed": "g3.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 101.99267564807087
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 6,
+     "fixed": "g3.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 120.89699171797838
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 7,
+     "fixed": "g3.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 128.58628389192745
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 8,
+     "fixed": "g3.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 125.91891421191394
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 9,
+     "fixed": "g3.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 125.71851066604722
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 0,
+     "fixed": "g4.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 126.6091445449274
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 1,
+     "fixed": "g4.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 128.16790013504215
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 2,
+     "fixed": "g4.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 128.3463733800454
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 4,
+     "fixed": "g4.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 126.68633093999233
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 5,
+     "fixed": "g4.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 125.16504423692822
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 6,
+     "fixed": "g4.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 119.00966723402962
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 7,
+     "fixed": "g4.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 123.23965167801362
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 8,
+     "fixed": "g4.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 115.74962781800423
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 9,
+     "fixed": "g4.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 116.03393696597777
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 0,
+     "fixed": "g5.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 125.6523028180236
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 1,
+     "fixed": "g5.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 125.25943036598619
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 2,
+     "fixed": "g5.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 129.33968284504954
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 3,
+     "fixed": "g5.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 127.73307244409807
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 5,
+     "fixed": "g5.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 126.23821032606065
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 6,
+     "fixed": "g5.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 124.67697409703396
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 7,
+     "fixed": "g5.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 117.791984432959
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 8,
+     "fixed": "g5.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 119.35101772798225
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 9,
+     "fixed": "g5.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 116.30352003197186
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 0,
+     "fixed": "g6.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 116.30998045101296
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 1,
+     "fixed": "g6.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 100.38776143698487
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 2,
+     "fixed": "g6.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 106.85201861197129
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 3,
+     "fixed": "g6.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 109.41905918996781
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 4,
+     "fixed": "g6.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 107.45004515803885
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 6,
+     "fixed": "g6.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 104.26817546691746
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 7,
+     "fixed": "g6.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 105.56253599794582
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 8,
+     "fixed": "g6.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 105.04036587895826
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 9,
+     "fixed": "g6.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 104.31044381204993
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 0,
+     "fixed": "g7.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 104.24478148296475
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 1,
+     "fixed": "g7.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 105.57994358905125
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 2,
+     "fixed": "g7.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 106.02912411501165
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 3,
+     "fixed": "g7.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 99.33380422496703
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 4,
+     "fixed": "g7.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 102.71379692095798
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 5,
+     "fixed": "g7.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 109.72827821504325
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 7,
+     "fixed": "g7.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 106.4829888609238
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 8,
+     "fixed": "g7.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 106.54400020907633
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 9,
+     "fixed": "g7.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 105.99858159595169
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 0,
+     "fixed": "g8.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 106.29378764203284
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 1,
+     "fixed": "g8.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 105.2628927679034
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 2,
+     "fixed": "g8.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 104.30444011208601
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 3,
+     "fixed": "g8.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 104.10660583700519
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 4,
+     "fixed": "g8.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 104.71881461702287
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 5,
+     "fixed": "g8.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 102.22189644596074
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 6,
+     "fixed": "g8.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 101.60660247504711
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 8,
+     "fixed": "g8.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 103.55041713907849
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 9,
+     "fixed": "g8.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 104.78498287405819
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 0,
+     "fixed": "g9.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 103.77611238393001
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 1,
+     "fixed": "g9.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 100.64299992099404
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 2,
+     "fixed": "g9.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 102.63987187400926
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 3,
+     "fixed": "g9.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 103.30876949301455
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 4,
+     "fixed": "g9.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 102.28120334702544
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 5,
+     "fixed": "g9.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 102.35325017897412
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 6,
+     "fixed": "g9.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 101.42011564492714
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 7,
+     "fixed": "g9.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 106.93012444197666
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 9,
+     "fixed": "g9.nii.gz",
+     "moving": "g10.nii.gz",
+     "seconds": 102.56509454594925
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 0,
+     "fixed": "g10.nii.gz",
+     "moving": "g1.nii.gz",
+     "seconds": 100.9619900980033
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 1,
+     "fixed": "g10.nii.gz",
+     "moving": "g2.nii.gz",
+     "seconds": 108.78094244899694
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 2,
+     "fixed": "g10.nii.gz",
+     "moving": "g3.nii.gz",
+     "seconds": 106.51845750701614
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 3,
+     "fixed": "g10.nii.gz",
+     "moving": "g4.nii.gz",
+     "seconds": 103.2542186769424
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 4,
+     "fixed": "g10.nii.gz",
+     "moving": "g5.nii.gz",
+     "seconds": 102.77083685109392
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 5,
+     "fixed": "g10.nii.gz",
+     "moving": "g6.nii.gz",
+     "seconds": 103.08134721498936
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 6,
+     "fixed": "g10.nii.gz",
+     "moving": "g7.nii.gz",
+     "seconds": 102.32538804702926
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 7,
+     "fixed": "g10.nii.gz",
+     "moving": "g8.nii.gz",
+     "seconds": 102.00972741795704
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 8,
+     "fixed": "g10.nii.gz",
+     "moving": "g9.nii.gz",
+     "seconds": 108.40822179999668
+    }
+   ]
+  },
+  "cumc12": {
+   "n_pairs": 132,
+   "init": "com",
+   "config": {
+    "settings_from": "test_cumc12.py",
+    "affine_iters": [
+     100,
+     50,
+     25,
+     20
+    ],
+    "loss": "cc",
+    "iterations": [
+     100,
+     50,
+     25
+    ],
+    "cc_kernel_size": 5,
+    "optimizer_lr": 0.5,
+    "smooth_grad_sigma": 1
+   },
+   "seconds": {
+    "n": 132,
+    "mean": 175.51230932677706,
+    "sd": 16.407236271654735,
+    "median": 176.357523814484,
+    "q1": 168.38448812122806,
+    "q3": 182.81960790444282,
+    "min": 84.26752565102652,
+    "max": 205.7320358720608
+   },
+   "pairs": [
+    {
+     "fixed_idx": 0,
+     "moving_idx": 1,
+     "fixed": "m1.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 159.43513690703548
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 2,
+     "fixed": "m1.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 160.08764307305682
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 3,
+     "fixed": "m1.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 161.32919515203685
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 4,
+     "fixed": "m1.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 165.87063318293076
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 5,
+     "fixed": "m1.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 166.11769209697377
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 6,
+     "fixed": "m1.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 162.81480087293312
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 7,
+     "fixed": "m1.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 163.73293776100036
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 8,
+     "fixed": "m1.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 160.65710474795196
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 9,
+     "fixed": "m1.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 162.09323072701227
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 10,
+     "fixed": "m1.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 175.04093003692105
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 11,
+     "fixed": "m1.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 160.89977350400295
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 0,
+     "fixed": "m2.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 165.80200194905046
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 2,
+     "fixed": "m2.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 166.25820512499195
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 3,
+     "fixed": "m2.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 164.72756065102294
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 4,
+     "fixed": "m2.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 162.53766164300032
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 5,
+     "fixed": "m2.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 166.1722056280123
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 6,
+     "fixed": "m2.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 166.7469004840823
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 7,
+     "fixed": "m2.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 170.37071264104452
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 8,
+     "fixed": "m2.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 154.97091264405753
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 9,
+     "fixed": "m2.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 168.44742544798646
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 10,
+     "fixed": "m2.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 172.3839885839261
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 11,
+     "fixed": "m2.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 168.39542064093985
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 0,
+     "fixed": "m3.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 163.7366938329069
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 1,
+     "fixed": "m3.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 166.61932095594238
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 3,
+     "fixed": "m3.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 172.23366071493365
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 4,
+     "fixed": "m3.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 172.0484829150373
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 5,
+     "fixed": "m3.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 170.14668169792276
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 6,
+     "fixed": "m3.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 187.66432812309358
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 7,
+     "fixed": "m3.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 182.4795185609255
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 8,
+     "fixed": "m3.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 193.03965682396665
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 9,
+     "fixed": "m3.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 188.15518455801066
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 10,
+     "fixed": "m3.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 191.70129210094456
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 11,
+     "fixed": "m3.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 201.10536123497877
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 0,
+     "fixed": "m4.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 199.91904593794607
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 1,
+     "fixed": "m4.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 189.9876313690329
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 2,
+     "fixed": "m4.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 195.44959090999328
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 4,
+     "fixed": "m4.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 205.02647484699264
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 5,
+     "fixed": "m4.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 202.18947755603585
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 6,
+     "fixed": "m4.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 204.3585171949817
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 7,
+     "fixed": "m4.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 205.7320358720608
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 8,
+     "fixed": "m4.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 107.66816587804351
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 9,
+     "fixed": "m4.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 141.0031632790342
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 10,
+     "fixed": "m4.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 202.48977854300756
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 11,
+     "fixed": "m4.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 205.1290616800543
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 0,
+     "fixed": "m5.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 205.09349512599874
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 1,
+     "fixed": "m5.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 199.35881677409634
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 2,
+     "fixed": "m5.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 204.4599985529203
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 3,
+     "fixed": "m5.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 182.9329710189486
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 5,
+     "fixed": "m5.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 181.0582658369094
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 6,
+     "fixed": "m5.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 187.44071238406468
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 7,
+     "fixed": "m5.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 183.1392546199495
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 8,
+     "fixed": "m5.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 186.00308562803548
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 9,
+     "fixed": "m5.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 184.37475029192865
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 10,
+     "fixed": "m5.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 181.2251334899338
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 11,
+     "fixed": "m5.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 165.87099946301896
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 0,
+     "fixed": "m6.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 165.47830862400588
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 1,
+     "fixed": "m6.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 172.3315236379858
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 2,
+     "fixed": "m6.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 166.91047282807995
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 3,
+     "fixed": "m6.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 168.3808439479908
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 4,
+     "fixed": "m6.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 171.7505317890318
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 6,
+     "fixed": "m6.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 171.2531888920348
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 7,
+     "fixed": "m6.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 175.0571075200569
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 8,
+     "fixed": "m6.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 172.57792034500744
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 9,
+     "fixed": "m6.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 174.91096407803707
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 10,
+     "fixed": "m6.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 178.19375887606293
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 11,
+     "fixed": "m6.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 182.15429999004118
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 0,
+     "fixed": "m7.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 183.0881067729788
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 1,
+     "fixed": "m7.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 110.12129242997617
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 2,
+     "fixed": "m7.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 154.43041465000715
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 3,
+     "fixed": "m7.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 177.2179515720345
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 4,
+     "fixed": "m7.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 177.8731310449075
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 5,
+     "fixed": "m7.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 177.07370107306633
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 7,
+     "fixed": "m7.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 177.37304116599262
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 8,
+     "fixed": "m7.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 179.6254084650427
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 9,
+     "fixed": "m7.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 178.23132759693544
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 10,
+     "fixed": "m7.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 180.46188831096515
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 11,
+     "fixed": "m7.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 185.65652949200012
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 0,
+     "fixed": "m8.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 188.47908800595906
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 1,
+     "fixed": "m8.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 184.3358163330704
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 2,
+     "fixed": "m8.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 184.58558510104194
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 3,
+     "fixed": "m8.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 191.0395279090153
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 4,
+     "fixed": "m8.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 167.75350996502675
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 5,
+     "fixed": "m8.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 168.20409952499904
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 6,
+     "fixed": "m8.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 169.37924774095882
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 8,
+     "fixed": "m8.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 172.43928341101855
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 9,
+     "fixed": "m8.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 170.05531688104384
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 10,
+     "fixed": "m8.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 173.26410400890745
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 11,
+     "fixed": "m8.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 180.6040192199871
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 0,
+     "fixed": "m9.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 177.97372440900654
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 1,
+     "fixed": "m9.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 176.4280164029915
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 2,
+     "fixed": "m9.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 181.0452787190443
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 3,
+     "fixed": "m9.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 180.45375088206492
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 4,
+     "fixed": "m9.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 180.4920106889913
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 5,
+     "fixed": "m9.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 180.07715565606486
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 6,
+     "fixed": "m9.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 183.40347326395568
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 7,
+     "fixed": "m9.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 176.28703122597653
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 9,
+     "fixed": "m9.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 179.9628761349013
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 10,
+     "fixed": "m9.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 180.16134208196308
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 11,
+     "fixed": "m9.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 179.2803612150019
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 0,
+     "fixed": "m10.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 177.8059888749849
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 1,
+     "fixed": "m10.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 173.04460487305187
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 2,
+     "fixed": "m10.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 174.9085747950012
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 3,
+     "fixed": "m10.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 178.00467248191126
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 4,
+     "fixed": "m10.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 167.566419544979
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 5,
+     "fixed": "m10.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 173.73236374906264
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 6,
+     "fixed": "m10.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 168.09887593705207
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 7,
+     "fixed": "m10.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 177.44946128397714
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 8,
+     "fixed": "m10.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 180.2575460629305
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 10,
+     "fixed": "m10.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 176.5546483709477
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 11,
+     "fixed": "m10.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 174.8277043380076
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 0,
+     "fixed": "m11.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 177.84773293905891
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 1,
+     "fixed": "m11.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 173.93343278300017
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 2,
+     "fixed": "m11.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 174.08637764991727
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 3,
+     "fixed": "m11.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 173.18818191997707
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 4,
+     "fixed": "m11.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 174.1559010129422
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 5,
+     "fixed": "m11.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 176.45099311403465
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 6,
+     "fixed": "m11.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 177.414318802068
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 7,
+     "fixed": "m11.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 185.53066408005543
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 8,
+     "fixed": "m11.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 174.77339040592778
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 9,
+     "fixed": "m11.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 186.0335185159929
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 11,
+     "fixed": "m11.nii.gz",
+     "moving": "m12.nii.gz",
+     "seconds": 180.51988990197424
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 0,
+     "fixed": "m12.nii.gz",
+     "moving": "m1.nii.gz",
+     "seconds": 84.26752565102652
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 1,
+     "fixed": "m12.nii.gz",
+     "moving": "m2.nii.gz",
+     "seconds": 190.75422238605097
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 2,
+     "fixed": "m12.nii.gz",
+     "moving": "m3.nii.gz",
+     "seconds": 188.1271276579937
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 3,
+     "fixed": "m12.nii.gz",
+     "moving": "m4.nii.gz",
+     "seconds": 173.48014372494072
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 4,
+     "fixed": "m12.nii.gz",
+     "moving": "m5.nii.gz",
+     "seconds": 169.69705284095835
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 5,
+     "fixed": "m12.nii.gz",
+     "moving": "m6.nii.gz",
+     "seconds": 163.9139045670163
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 6,
+     "fixed": "m12.nii.gz",
+     "moving": "m7.nii.gz",
+     "seconds": 174.17320552200545
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 7,
+     "fixed": "m12.nii.gz",
+     "moving": "m8.nii.gz",
+     "seconds": 176.06755056302063
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 8,
+     "fixed": "m12.nii.gz",
+     "moving": "m9.nii.gz",
+     "seconds": 178.54199842293747
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 9,
+     "fixed": "m12.nii.gz",
+     "moving": "m10.nii.gz",
+     "seconds": 178.12967931793537
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 10,
+     "fixed": "m12.nii.gz",
+     "moving": "m11.nii.gz",
+     "seconds": 174.69814588897862
+    }
+   ]
+  },
+  "ibsr18": {
+   "n_pairs": 306,
+   "init": "com",
+   "config": {
+    "settings_from": "test_ibsr.py",
+    "affine_iters": [
+     200,
+     100,
+     50,
+     20
+    ],
+    "loss": "cc",
+    "iterations": [
+     100,
+     50,
+     50
+    ],
+    "cc_kernel_size": 5,
+    "optimizer_lr": 0.5,
+    "smooth_grad_sigma": 1,
+    "smooth_warp_sigma": 0.5,
+    "optimizer_params": {
+     "beta1": 0.5,
+     "beta2": 0.75
+    }
+   },
+   "seconds": {
+    "n": 306,
+    "mean": 379.16266341732467,
+    "sd": 25.221200698227292,
+    "median": 371.19945721997647,
+    "q1": 359.81346625325386,
+    "q3": 398.0846644906851,
+    "min": 346.3526379520772,
+    "max": 441.3457781599136
+   },
+   "pairs": [
+    {
+     "fixed_idx": 0,
+     "moving_idx": 1,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 354.32856726902537
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 2,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 355.44500898802653
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 3,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 364.7788007160416
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 4,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 363.29981288395356
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 5,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 362.5525779699674
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 6,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 366.704538405058
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 7,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 364.84520301397424
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 8,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 366.06316972896457
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 9,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 377.2853386310162
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 10,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 373.05498479295056
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 11,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 370.73583139199764
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 12,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 371.6369420050178
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 13,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 374.5079568900401
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 14,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 368.7679555149516
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 15,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 367.4630164769478
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 16,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 363.6276497099316
+    },
+    {
+     "fixed_idx": 0,
+     "moving_idx": 17,
+     "fixed": "IBSR_01_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 360.74449671804905
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 0,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 362.32828142901417
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 2,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 362.857548422995
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 3,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 378.6608446709579
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 4,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 371.2953697129851
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 5,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 371.41728680196684
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 6,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 371.6162029328989
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 7,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 371.71401640202384
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 8,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 371.8531104120193
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 9,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 369.0258465659572
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 10,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 352.60114848590456
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 11,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 357.11302167503163
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 12,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 386.78659419796895
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 13,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 382.59282477002125
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 14,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 382.28728612104896
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 15,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 383.9613124700263
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 16,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 389.679231397924
+    },
+    {
+     "fixed_idx": 1,
+     "moving_idx": 17,
+     "fixed": "IBSR_02_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 388.9509378869552
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 0,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 391.17575152998324
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 1,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 394.37489386391826
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 3,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 386.335292542004
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 4,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 385.6414148550248
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 5,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 380.4904682500055
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 6,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 380.2979481329676
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 7,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 382.09521872911137
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 8,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 394.2306038030656
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 9,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 396.6927353879437
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 10,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 392.04845516500063
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 11,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 395.328772669076
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 12,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 395.41291758499574
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 13,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 398.03687540092506
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 14,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 390.15602001699153
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 15,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 384.6502628379967
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 16,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 379.22477483493276
+    },
+    {
+     "fixed_idx": 2,
+     "moving_idx": 17,
+     "fixed": "IBSR_03_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 378.52699184801895
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 0,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 378.59548895596527
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 1,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 362.9850112439599
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 2,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 360.9840977160493
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 4,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 358.32863134506624
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 5,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 360.1462625749409
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 6,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 363.00051704305224
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 7,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 359.44201920798514
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 8,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 349.5211647419492
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 9,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 356.0110320500098
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 10,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 347.8769931199495
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 11,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 356.59627041209023
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 12,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 351.8013930709567
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 13,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 347.5003387159668
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 14,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 347.9522813379299
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 15,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 346.88317447097506
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 16,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 346.42332272802014
+    },
+    {
+     "fixed_idx": 3,
+     "moving_idx": 17,
+     "fixed": "IBSR_04_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 367.61910880799405
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 0,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 356.267553520971
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 1,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 360.67505268997047
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 2,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 355.4264897899702
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 3,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 351.78507455799263
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 5,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 347.0504703980405
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 6,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 352.8257002660539
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 7,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 346.3526379520772
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 8,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 347.95055825507734
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 9,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 348.6226380820153
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 10,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 349.7583114440786
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 11,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 357.5275385589339
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 12,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 366.3138523569796
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 13,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 371.917829093989
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 14,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 367.8774123690091
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 15,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 365.9253379930742
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 16,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 358.66947549197357
+    },
+    {
+     "fixed_idx": 4,
+     "moving_idx": 17,
+     "fixed": "IBSR_05_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 357.31592883495614
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 0,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 354.20057007903233
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 1,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 352.98401567107067
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 2,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 350.8999746659538
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 3,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 350.3246125660371
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 4,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 351.51073460897896
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 6,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 346.6751340900082
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 7,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 351.7420308199944
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 8,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 371.9643561029807
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 9,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 368.4367329609813
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 10,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 368.48864063608926
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 11,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 362.23672928800806
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 12,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 360.48474143398926
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 13,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 355.5391148959752
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 14,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 360.9186021370115
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 15,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 352.4378465049667
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 16,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 357.28418082301505
+    },
+    {
+     "fixed_idx": 5,
+     "moving_idx": 17,
+     "fixed": "IBSR_06_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 359.4638956609415
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 0,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 351.95676628197543
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 1,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 353.4711809679866
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 2,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 375.04262418393046
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 3,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 377.0365665489808
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 4,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 376.156051989994
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 5,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 379.09319282893557
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 7,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 381.2725085950224
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 8,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 379.378999019973
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 9,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 380.1540421859827
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 10,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 376.8520923720207
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 11,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 368.46173681202345
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 12,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 366.7724793419475
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 13,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 366.9830614429666
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 14,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 369.37030089099426
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 15,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 371.4451913969824
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 16,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 382.3800951220328
+    },
+    {
+     "fixed_idx": 6,
+     "moving_idx": 17,
+     "fixed": "IBSR_07_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 377.60531259397976
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 0,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 376.55194564396515
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 1,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 372.4462095729541
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 2,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 373.87111468298826
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 3,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 374.4808938029455
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 4,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 369.2579239499755
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 5,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 367.32925805600826
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 6,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 362.1029461019207
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 8,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 370.08619393093977
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 9,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 373.92741963500157
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 10,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 372.4066106840037
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 11,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 384.87696987297386
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 12,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 373.07576577493455
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 13,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 378.6028556029778
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 14,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 370.34029033908155
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 15,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 369.1469254390104
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 16,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 368.80766874202527
+    },
+    {
+     "fixed_idx": 7,
+     "moving_idx": 17,
+     "fixed": "IBSR_08_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 366.37667373300064
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 0,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 360.44762206298765
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 1,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 362.125237655011
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 2,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 370.32448753295466
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 3,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 369.3923821479548
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 4,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 370.9386492719641
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 5,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 369.486151447054
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 6,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 375.44755423499737
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 7,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 370.00245031993836
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 9,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 365.9936810679501
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 10,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 364.90273968398105
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 11,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 363.96368402894586
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 12,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 367.3401084339712
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 13,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 363.0206438760506
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 14,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 359.37674715102185
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 15,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 372.4686217160197
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 16,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 368.1015711980872
+    },
+    {
+     "fixed_idx": 8,
+     "moving_idx": 17,
+     "fixed": "IBSR_09_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 371.3449786499841
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 0,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 373.75127895595506
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 1,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 369.83029597299173
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 2,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 367.9564113540109
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 3,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 410.12700216204394
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 4,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 414.8705806870712
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 5,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 416.14925308094826
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 6,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 421.672282214975
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 7,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 418.9655001750216
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 8,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 419.943533260026
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 10,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 416.680776250083
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 11,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 413.11393618898
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 12,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 416.8172545279376
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 13,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 416.23417317599524
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 14,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 412.23453474603593
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 15,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 415.9631588649936
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 16,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 412.3560289629968
+    },
+    {
+     "fixed_idx": 9,
+     "moving_idx": 17,
+     "fixed": "IBSR_10_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 415.9318381539779
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 0,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 414.0954627840547
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 1,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 414.58619434491266
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 2,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 412.45663397503085
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 3,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 413.08648795005865
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 4,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 409.82259911694564
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 5,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 416.04851454508025
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 6,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 415.7955311910482
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 7,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 414.30206304299645
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 8,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 411.9560552398907
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 9,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 420.2488710010657
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 11,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 411.1775448130211
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 12,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 414.72962496895343
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 13,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 372.14195610489696
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 14,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 372.525271016988
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 15,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 375.2634994429536
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 16,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 372.30470768304076
+    },
+    {
+     "fixed_idx": 10,
+     "moving_idx": 17,
+     "fixed": "IBSR_11_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 374.439835416968
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 0,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 366.627520043985
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 1,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 366.9329527360387
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 2,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 364.7984049139777
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 3,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 359.8852410099935
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 4,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 355.87284767092206
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 5,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 358.06364800594747
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 6,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 355.1652355119586
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 7,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 352.71620200993493
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 8,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 373.53921292105224
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 9,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 363.0786885189591
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 10,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 359.23098482296336
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 12,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 358.81385291100014
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 13,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 355.2167122820392
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 14,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 352.7476505819941
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 15,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 352.0640059360303
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 16,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 349.8244294389151
+    },
+    {
+     "fixed_idx": 11,
+     "moving_idx": 17,
+     "fixed": "IBSR_12_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 350.6808317450341
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 0,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 352.32484122004826
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 1,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 348.2842024520505
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 2,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 347.7695627299836
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 3,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 371.1035447269678
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 4,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 418.42418588802684
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 5,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 421.64556780899875
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 6,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 424.2767523470102
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 7,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 422.42981948598754
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 8,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 421.4808823519852
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 9,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 422.8730605050223
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 10,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 422.4014335599495
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 11,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 425.8707789480686
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 13,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 421.5147744449787
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 14,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 421.4824716600124
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 15,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 422.2885125949979
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 16,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 420.55905807297677
+    },
+    {
+     "fixed_idx": 12,
+     "moving_idx": 17,
+     "fixed": "IBSR_13_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 423.11118289409205
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 0,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 425.8617399419891
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 1,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 420.4059812469641
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 2,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 417.2201405590167
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 3,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 415.0948833390139
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 4,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 420.0530993769644
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 5,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 429.2269302800996
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 6,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 425.95108683407307
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 7,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 428.1417194799287
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 8,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 439.74482530297246
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 9,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 441.2183774249861
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 10,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 441.3457781599136
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 11,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 429.72758716891985
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 12,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 411.15486942999996
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 14,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 415.99139140499756
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 15,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 424.8794807509985
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 16,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 420.8802196079632
+    },
+    {
+     "fixed_idx": 13,
+     "moving_idx": 17,
+     "fixed": "IBSR_14_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 420.8898051499855
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 0,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 431.474308092962
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 1,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 437.6872252220055
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 2,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 432.41258887492586
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 3,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 422.50030979607254
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 4,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 400.33009920292534
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 5,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 399.61743262410164
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 6,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 400.5981057869503
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 7,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 393.88141323591117
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 8,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 395.8380378220463
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 9,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 434.2635517969029
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 10,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 430.9584712421056
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 11,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 436.05996778293047
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 12,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 398.22803175996523
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 13,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 407.95905140892137
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 15,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 409.5592812469695
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 16,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 401.03228544199374
+    },
+    {
+     "fixed_idx": 14,
+     "moving_idx": 17,
+     "fixed": "IBSR_15_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 410.54313891602214
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 0,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 409.3273097339552
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 1,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 408.7045030989684
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 2,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 403.51508188596927
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 3,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 406.089744741912
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 4,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 408.615927345003
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 5,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 371.6565436470555
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 6,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 368.1989264979493
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 7,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 366.9780115330359
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 8,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 363.00812153401785
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 9,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 359.3474261079682
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 10,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 354.80673426704016
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 11,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 351.5288995880401
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 12,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 351.26546978601255
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 13,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 378.0484720520908
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 14,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 367.82044224999845
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 16,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 365.64177417499013
+    },
+    {
+     "fixed_idx": 15,
+     "moving_idx": 17,
+     "fixed": "IBSR_16_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 362.1842274329392
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 0,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 361.18151511100587
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 1,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 357.43911729194224
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 2,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 354.8004966949811
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 3,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 355.05180903407745
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 4,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 351.46850989293307
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 5,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 351.8133915090002
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 6,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 351.34416829410475
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 7,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 353.26403935207054
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 8,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 378.3637288049795
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 9,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 372.9253574599279
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 10,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 371.5923601608956
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 11,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 364.2755488830153
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 12,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 358.15869707090314
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 13,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 351.67491739301477
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 14,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 372.36062483501155
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 15,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 367.85355456499383
+    },
+    {
+     "fixed_idx": 16,
+     "moving_idx": 17,
+     "fixed": "IBSR_17_ana_strip.nii.gz",
+     "moving": "IBSR_18_ana_strip.nii.gz",
+     "seconds": 366.97222810797393
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 0,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_01_ana_strip.nii.gz",
+     "seconds": 363.2306023630081
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 1,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_02_ana_strip.nii.gz",
+     "seconds": 357.2919392969925
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 2,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_03_ana_strip.nii.gz",
+     "seconds": 357.2139520350611
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 3,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_04_ana_strip.nii.gz",
+     "seconds": 360.7117481220048
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 4,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_05_ana_strip.nii.gz",
+     "seconds": 358.49266717000864
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 5,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_06_ana_strip.nii.gz",
+     "seconds": 378.8080482130172
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 6,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_07_ana_strip.nii.gz",
+     "seconds": 375.6226490229601
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 7,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_08_ana_strip.nii.gz",
+     "seconds": 373.87605093594175
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 8,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_09_ana_strip.nii.gz",
+     "seconds": 362.8247260079952
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 9,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_10_ana_strip.nii.gz",
+     "seconds": 359.598141983035
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 10,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_11_ana_strip.nii.gz",
+     "seconds": 365.22060004703235
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 11,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_12_ana_strip.nii.gz",
+     "seconds": 360.19170253607444
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 12,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_13_ana_strip.nii.gz",
+     "seconds": 358.6108333810698
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 13,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_14_ana_strip.nii.gz",
+     "seconds": 357.03487286297604
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 14,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_15_ana_strip.nii.gz",
+     "seconds": 360.633199524018
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 15,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_16_ana_strip.nii.gz",
+     "seconds": 351.9181487810565
+    },
+    {
+     "fixed_idx": 17,
+     "moving_idx": 16,
+     "fixed": "IBSR_18_ana_strip.nii.gz",
+     "moving": "IBSR_17_ana_strip.nii.gz",
+     "seconds": 357.18830976902973
+    }
+   ]
+  }
+ }
+}

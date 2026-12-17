@@ -228,15 +228,13 @@ done
 ```
 
 On one machine, the full CPU benchmark takes about 19 days: roughly 0.5 day for MGH10, 1 day for CUMC12, 3.5 days for
-IBSR18 and 14 days for LPBA40, almost all of it in ANTs and FireANTs SyN. To get representative numbers sooner,
-time a subset of pairs per dataset with `--pair-end N`. Run one timing process at a time, and don't run the CPU and
-GPU benchmarks together, so that runs don't compete for cores.
+IBSR18 and 14 days for LPBA40, almost all of it in ANTs and FireANTs SyN.
 
 - **Resume:** re-running a command continues where it stopped. Pairs already logged with the same inputs,
   initialisation and settings are skipped.
-- **Splitting the work:** `--pair-start`, `--pair-end` and `--tag` select a slice of the sorted pair list and write it
-  to its own log file. The reported CPU numbers were produced this way, as many Slurm jobs on separate machines.
-  They are not needed on one machine.
+- **Distributed runs:** `--pair-start`, `--pair-end` and `--tag` select a block of the sorted pair list and write it to
+  its own log file, so the benchmark can be submitted as blocks of jobs via Slurm or other distributed compute. The
+  reported CPU numbers were produced this way.
 - **Optional:** `FIG4A_STAGE_DIR` copies the inputs to local disk before timing; `FIG4A_TMP` sets the temporary folder.
 
 **Output:** one JSON line per pair in `<out>/<dataset>__<method>__<device>[__<tag>].jsonl`. Each line holds `seconds`,

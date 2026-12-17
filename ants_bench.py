@@ -1,4 +1,4 @@
-"""ANTs (ANTsPy) CPU timing for Fig. 4a. FireANTs is timed by bench.py; shared code is in fig4a_common.py.
+"""ANTs (ANTsPy) CPU timing for Fig. 4a. FireANTs is timed by bench.py; shared code is in utils.py.
 
 Schedule: SyNOnly, CC metric with radius 3 (7^3 window), iterations 200/100/50 at
 shrink 4/2/1.
@@ -6,7 +6,7 @@ Untimed centre-of-mass translation as the initial transform (--init com, default
 Only the ants.registration call is timed.
 """
 import os, shutil, sys, time
-import fig4a_common as C
+import utils as C
 
 p = C.parser(["ants"], "ANTs timing")
 args = p.parse_args()

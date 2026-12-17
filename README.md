@@ -8,7 +8,7 @@ doi:10.1038/s41467-026-72508-3), for the addendum.
 |---|---|
 | `bench.py` | FireANTs greedy and SyN, CPU or GPU: timing, and Dice with `--dice` |
 | `ants_bench.py` | ANTs (ANTsPy) SyN, CPU timing |
-| `fig4a_common.py` | Shared code: arguments, image pairs, per-pair log with resume, provenance, timing loop |
+| `utils.py` | Shared code: arguments, image pairs, per-pair log with resume, provenance, timing loop |
 
 ## Protocol
 
@@ -16,8 +16,9 @@ doi:10.1038/s41467-026-72508-3), for the addendum.
 - **Timed:** only the deformable registration call (`time.perf_counter`, CUDA synchronised on GPU). Image loading,
   initialisation, the affine step and Dice are untimed.
 - **Initialisation:** centre-of-mass translation for every method (untimed, `--init com`).
-- **FireANTs settings:** each dataset's own script (`fireants/scripts/pairwise/test_*.py` at FireANTs `3a0a6a9`),
-  copied into `bench.py`, including iterations, CC window and smoothing. The affine step runs on GPU only, as in the
+- **FireANTs settings:** each dataset's own script at FireANTs `3a0a6a9`
+  ([MGH10](https://github.com/rohitrango/FireANTs/blob/3a0a6a90b59794db17823a3255987b532b44a525/fireants/scripts/pairwise/test_mgh10.py), [CUMC12](https://github.com/rohitrango/FireANTs/blob/3a0a6a90b59794db17823a3255987b532b44a525/fireants/scripts/pairwise/test_cumc12.py), [IBSR18](https://github.com/rohitrango/FireANTs/blob/3a0a6a90b59794db17823a3255987b532b44a525/fireants/scripts/pairwise/test_ibsr.py),
+  [LPBA40](https://github.com/rohitrango/FireANTs/blob/3a0a6a90b59794db17823a3255987b532b44a525/fireants/scripts/pairwise/test_lpba40.py)), copied into `bench.py`, including iterations, CC window and smoothing. The affine step runs on GPU only, as in the
   scripts. Loss: `fusedcc` on GPU, `cc` on CPU. Other deviations from the scripts are listed at the top of `bench.py`.
 - **ANTs settings:** `SyNOnly`, CC radius 3, iterations 200/100/50.
 - **Threads:** 32 for every CPU method.
@@ -194,17 +195,7 @@ git rev-parse --short HEAD > HARNESS_COMMIT      # recorded in every result line
 export CUDA_VISIBLE_DEVICES=0                    # the GPU to use
 ```
 
-**1. Quick check (one dataset, first 10 pairs; about 1 hour 10 minutes, mostly ANTs):**
-
-```bash
-python bench.py      --dataset mgh10 --method fireants_greedy --device cuda --pair-end 10 --data-root $DATA --out results/check
-python bench.py      --dataset mgh10 --method fireants_greedy --device cpu --threads 32 --pair-end 10 --data-root $DATA --out results/check
-python ants_bench.py --dataset mgh10 --method ants --device cpu --threads 32 --pair-end 10 --data-root $DATA --out results/check
-```
-
-Each command prints one line per pair with its time in seconds; with `--dice`, it also prints the Dice score.
-
-**2. GPU timing and Dice, all datasets (a few hours):**
+**1. GPU timing and Dice, all datasets (a few hours):**
 
 ```bash
 for ds in mgh10 cumc12 ibsr18 lpba40; do
@@ -216,7 +207,7 @@ for ds in mgh10 cumc12 ibsr18 lpba40; do
 done
 ```
 
-**3. CPU timing, all datasets, 32 threads:**
+**2. CPU timing, all datasets, 32 threads:**
 
 ```bash
 for ds in mgh10 cumc12 ibsr18 lpba40; do

@@ -1,5 +1,5 @@
 """FireANTs timing and Dice for Fig. 4a, following the four test scripts (fireants/scripts/pairwise/test_*.py @ 3a0a6a9).
-ANTs is timed by ants_bench.py; shared code is in fig4a_common.py.
+ANTs is timed by ants_bench.py; shared code is in utils.py.
 
 One process = one (dataset, method, device), optionally a block of the sorted pair list. Each pair writes one JSON
 line immediately (raw seconds); re-running resumes. Only the deformable registration call is timed
@@ -14,7 +14,7 @@ Per dataset, FireANTs uses its script's settings exactly (FIREANTS below). Delib
 - GPU: one untimed warm-up registration per process, logged with "warmup": true.
 """
 import os, re, sys, time
-import fig4a_common as C
+import utils as C
 
 p = C.parser(["fireants_greedy", "fireants_syn"], "FireANTs timing / Dice (per-dataset script settings)")
 p.add_argument("--dice", action="store_true",

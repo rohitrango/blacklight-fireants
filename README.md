@@ -184,27 +184,60 @@ $DATA/LPBA40/LPBA40_rigidly_registered_pairs/   $DATA/LPBA40/LPBA40_rigidly_regi
 $DATA/IBSR18_nitrc/IBSR_nifti_stripped/IBSR_*/   (*_ana_strip.nii.gz, *_seg_ana.nii.gz)
 ```
 
-## Running
+## Running on one workstation
+
+Everything below runs on a single machine: a Linux box with at least 32 CPU cores and one CUDA GPU. Start in the
+repository folder with the environment active and `DATA` set to the data root.
 
 ```bash
 git rev-parse --short HEAD > HARNESS_COMMIT      # recorded in every result line
+export CUDA_VISIBLE_DEVICES=0                    # the GPU to use
+```
+
+**1. Quick check (one dataset, first 10 pairs; about 1 hour 10 minutes, mostly ANTs):**
+
+```bash
+python bench.py      --dataset mgh10 --method fireants_greedy --device cuda --pair-end 10 --data-root $DATA --out results/check
+python bench.py      --dataset mgh10 --method fireants_greedy --device cpu --threads 32 --pair-end 10 --data-root $DATA --out results/check
+python ants_bench.py --dataset mgh10 --method ants --device cpu --threads 32 --pair-end 10 --data-root $DATA --out results/check
+```
+
+Each command prints one line per pair with its time in seconds; with `--dice`, it also prints the Dice score.
+
+**2. GPU timing and Dice, all datasets (a few hours):**
+
+```bash
 for ds in mgh10 cumc12 ibsr18 lpba40; do
-  # CPU timing, 32 threads
-  python ants_bench.py --dataset $ds --method ants --device cpu --threads 32 --data-root $DATA --out results/cpu
   for m in fireants_greedy fireants_syn; do
-    python bench.py --dataset $ds --method $m --device cpu --threads 32 --data-root $DATA --out results/cpu
-    # GPU timing
     python bench.py --dataset $ds --method $m --device cuda --data-root $DATA --out results/gpu
   done
-  # GPU Dice, FireANTs greedy (same settings and pairs as the GPU timing)
+  # Dice: FireANTs greedy, same settings and pairs as the timing run (kept separate so Dice does not slow the timing)
   python bench.py --dataset $ds --method fireants_greedy --device cuda --dice --data-root $DATA --out results/gpu_dice
 done
 ```
 
-- CPU runs take days in total. To split them over machines, give each process a slice of the sorted pair list with
-  `--pair-start`, `--pair-end` and a unique `--tag`. Run one CPU process per machine so runs don't share cores.
-- Re-running a command resumes: pairs already logged with the same inputs, initialisation and settings are skipped.
-- Optional: `FIG4A_STAGE_DIR` copies the inputs to local disk before timing; `FIG4A_TMP` sets the temporary folder.
+**3. CPU timing, all datasets, 32 threads:**
+
+```bash
+for ds in mgh10 cumc12 ibsr18 lpba40; do
+  python ants_bench.py --dataset $ds --method ants --device cpu --threads 32 --data-root $DATA --out results/cpu
+  for m in fireants_greedy fireants_syn; do
+    python bench.py --dataset $ds --method $m --device cpu --threads 32 --data-root $DATA --out results/cpu
+  done
+done
+```
+
+On one machine, the full CPU benchmark takes about 19 days: roughly 0.5 day for MGH10, 1 day for CUMC12, 3.5 days for
+IBSR18 and 14 days for LPBA40, almost all of it in ANTs and FireANTs SyN. To get representative numbers sooner,
+time a subset of pairs per dataset with `--pair-end N`. Run one timing process at a time, and don't run the CPU and
+GPU benchmarks together, so that runs don't compete for cores.
+
+- **Resume:** re-running a command continues where it stopped. Pairs already logged with the same inputs,
+  initialisation and settings are skipped.
+- **Splitting the work:** `--pair-start`, `--pair-end` and `--tag` select a slice of the sorted pair list and write it
+  to its own log file. The reported CPU numbers were produced this way, as many Slurm jobs on separate machines.
+  They are not needed on one machine.
+- **Optional:** `FIG4A_STAGE_DIR` copies the inputs to local disk before timing; `FIG4A_TMP` sets the temporary folder.
 
 **Output:** one JSON line per pair in `<out>/<dataset>__<method>__<device>[__<tag>].jsonl`. Each line holds `seconds`,
 the pair, the settings (`config`), the initialisation, package versions, CPU/GPU model, thread count and the harness

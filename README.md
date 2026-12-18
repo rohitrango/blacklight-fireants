@@ -243,5 +243,9 @@ warm-up line (`"warmup": true`), which is excluded from the results.
 | `results/dice_fireants_greedy_gpu.json` | FireANTs greedy Dice, GPU (same settings and pairs as the GPU timing) |
 
 Each file holds, per dataset: the settings and initialisation, summary statistics (mean, SD, median, quartiles,
-range) and every pair's value, plus the package versions and hardware. A dataset is included only when every ordered
-pair is done; `datasets_pending` lists the rest (CPU LPBA40 is still running).
+range) and every pair's value, plus the package versions and hardware. Every ordered pair of every dataset is
+included. Quartiles use Python's `statistics.quantiles` (default "exclusive" method).
+
+Notes on provenance:
+- Some records were written by an earlier version of this harness (`bench.py` as one file, `utils.py` named
+  `fig4a_common.py`); the settings, registration, timing and Dice code are identical. Each file's `harness_note` says so.
